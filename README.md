@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>macOS Aesthetics, Tactile Motion &amp; Focus Shell for Windows 11</strong><br>
-  A floating acrylic dock, adaptive dynamic pill, beat-synced music companion, split-flap study clock, and visual clipboard — packaged in one native Windows executable.
+  A floating acrylic dock, adaptive dynamic pill, beat-synced music companion, split-flap study clock, and visual clipboard - packaged in one native Windows executable.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 ---
 
 <p align="center">
-  <img src="public-release/media/promo-reel.webp" width="100%" alt="AHSiNA v1.0.0 Feature Reel — Floating Dock, Dynamic Music Pill, Split-Flap Flip Clock, Beat-Synced Companion, Clipboard Stash, and Settings Studio">
+  <img src="public-release/media/promo-reel.webp" width="100%" alt="AHSiNA v1.0.0 Feature Reel - Floating Dock, Dynamic Music Pill, Split-Flap Flip Clock, Beat-Synced Companion, Clipboard Stash, and Settings Studio">
 </p>
 
 <p align="center">
@@ -32,11 +32,11 @@
 
 ## Why AHSiNA?
 
-Your desktop shouldn't feel like a cramped spreadsheet. **AHSiNA** transforms Windows 11 into a fluid, whisper-quiet workspace inspired by macOS Big Sur and modern studio tools — with zero bloat, zero background services, zero browser runtime, and zero accounts.
+Your desktop shouldn't feel like a cramped spreadsheet. **AHSiNA** transforms Windows 11 into a fluid, whisper-quiet workspace inspired by macOS Big Sur and modern studio tools - with zero bloat, zero background services, zero browser runtime, and zero accounts.
 
-- **Single portable executable (`7 MB`)** — runs directly without modifying system files or requiring administrator rights.
-- **Try risk-free alongside Windows** — launch with `ahsina.exe --try` to preview everything next to your normal taskbar.
-- **Your taskbar is always protected** — an automatic failsafe guard restores your Windows taskbar immediately if you quit, lock, shut down, or restart.
+- **Single portable executable (`7 MB`)** - runs directly without modifying system files or requiring administrator rights.
+- **Try risk-free alongside Windows** - launch with `ahsina.exe --try` to preview everything next to your normal taskbar.
+- **Your taskbar is always protected** - an automatic failsafe guard restores your Windows taskbar immediately if you quit, lock, shut down, or restart.
 
 ---
 
@@ -79,7 +79,7 @@ Built for deep study sessions, creative flow, and making music feel alive on you
 Never lose something you copied or captured again:
 
 - **Visual Clipboard (`Win` + `V`):** Instantly browse and search texts, links, hex colour swatches, files, and full-resolution images. Press `Enter` to paste straight into your active window, `Ctrl` + `Enter` to copy without pasting, or `Ctrl` + `P` to pin favorites permanently. Automatically ignores sensitive items flagged by password managers.
-- **Drop-Ready Screenshot Pill:** Screenshots fly straight into the top pill for immediate drag-and-drop into chats, folders, or documents — or click to inspect and mark up on the spot.
+- **Drop-Ready Screenshot Pill:** Screenshots fly straight into the top pill for immediate drag-and-drop into chats, folders, or documents - or click to inspect and mark up on the spot.
 
 ---
 
